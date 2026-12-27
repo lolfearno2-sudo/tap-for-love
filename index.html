@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#d66589">
+  <title>Твой Д ♡ Для Сони</title>
+  <meta name="description" content="Нажми на меня, Соня ♡">
+  <link rel="icon" href="heart.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Nunito_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="love.css">
+  <script defer src="love.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <defs>
+      <path id="heart" d="M40 72C30 66 4 49 4 27C4 5 30 2 40 21C52 2 76 5 76 27C76 47 52 66 40 72Z"/>
+      <linearGradient id="berry" x1=".15" y1="0" x2=".48" y2="1">
+        <stop stop-color="#ffabb9"/><stop offset=".44" stop-color="#ff617e"/><stop offset=".88" stop-color="#ed345e"/><stop offset="1" stop-color="#ff668a"/>
+      </linearGradient>
+      <symbol id="sweet" viewBox="0 0 80 80" overflow="visible">
+        <use href="#heart" fill="url(#berry)" stroke="#b1375e" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M11 32C6 11 29 3 38 25C31 18 18 18 11 32ZM43 24Q55 3 69 20Q55 15 43 24Z" fill="#ffbcc6" opacity=".73"/>
+        <path d="M13 26Q14 18 22 17" fill="none" stroke="#fff7ed" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="12.5" cy="34" r="2.25" fill="#fff"/>
+        <path d="M47 62Q64 50 69 37Q63 47 45 55Q39 61 47 62Z" fill="#ff9ba9"/>
+      </symbol>
+      <symbol id="scribble" viewBox="0 0 50 50">
+        <path d="M23 43C17 35 1 22 6 11C11 1 21 7 24 21C29 7 39 3 43 11C49 22 32 37 23 43Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="glint" viewBox="0 0 40 48">
+        <path d="M20 2Q22 21 38 24Q22 26 20 46Q17 26 2 24Q17 21 20 2Z" fill="currentColor" stroke="currentColor" stroke-width="2.45" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="flower" viewBox="0 0 90 90">
+        <path d="M31 29C15 6 52 -5 55 23C73 2 93 30 68 42C97 53 73 83 55 63C54 95 15 82 30 58C1 69 -5 31 31 29Z" fill="#fffef5" stroke="#cb526e" stroke-width="3.5" stroke-linejoin="round"/>
+        <circle cx="44" cy="43" r="12.5" fill="#ffdb72" stroke="#eb9348" stroke-width="2.8"/>
+        <path d="M38 40Q39.7 36.5 43 36.5" stroke="#fffbe6" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div class="wall" aria-hidden="true">
+    <div id="writing"></div>
+    <div id="decorations"></div>
+  </div>
+  <button id="sound" type="button" aria-label="Озвучка" aria-pressed="true" title="Выключить звук">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M5 11.5h4l6.4-5.6q1.4-1 1.4.8v18.6q0 1.8-1.4.8L9 20.5H5q-2 0-2-2v-5q0-2 2-2Z" fill="currentColor"/>
+      <path class="on" d="M21 11.4q4 4.6 0 9.2M25 7.5q7.4 8.5 0 17"/>
+      <path class="off" d="m22 13 6 6m-6 0 6-6"/>
+    </svg>
+  </button>
+  <main>
+    <h1 class="sr-only">Для Сони от твоего Д</h1>
+    <div class="scene">
+      <div class="balloon">
+        <svg class="tail" viewBox="0 0 66 38" aria-hidden="true"><path fill="currentColor" d="M0 0H66C49 3 50 18 36 33Q33 36 30 33C16 18 18 3 0 0Z"/></svg>
+        <svg class="pin" aria-hidden="true" viewBox="0 0 80 80"><use href="#sweet"/></svg>
+        <svg class="pop" aria-hidden="true" viewBox="0 0 62 61"><path d="M13 12l20 16M40 2l6 16M3 40l20 3" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round"/></svg>
+        <p aria-live="polite" aria-atomic="true" id="phrase">Я люблю тебя</p>
+      </div>
+      <button type="button" id="avatar" aria-label="Нажми на меня" aria-describedby="phrase">
+        <span class="paper">
+          <svg class="drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 536" aria-hidden="true">
+            <defs>
+              <linearGradient id="jumper" x1=".19" x2=".7" y1="0" y2="1">
+                <stop stop-color="#bc9be6"/><stop offset=".44" stop-color="#9d76d7"/><stop offset="1" stop-color="#7a55ba"/>
+              </linearGradient>
+              <linearGradient id="fringe" x1=".3" x2=".5" y1="0" y2="1">
+                <stop stop-color="#a96446"/><stop offset=".41" stop-color="#7f4734"/><stop offset="1" stop-color="#492435"/>
+              </linearGradient>
+              <linearGradient id="complexion" x2="0" y2="1">
+                <stop stop-color="#ffc0a0"/><stop offset=".5" stop-color="#ffe2c5"/><stop offset=".82" stop-color="#ffdab9"/><stop offset="1" stop-color="#ffc3a7"/>
+              </linearGradient>
+              <radialGradient id="blush"><stop stop-color="#ff8085"/><stop offset=".64" stop-color="#ff9290" stop-opacity=".72"/><stop offset="1" stop-color="#ffaf90" stop-opacity="0"/></radialGradient>
+              <linearGradient id="iris" x2=".2" y2="1">
+                <stop stop-color="#2b1824"/><stop offset=".47" stop-color="#44232c"/><stop offset=".83" stop-color="#a75431"/><stop offset="1" stop-color="#ffb554"/>
+              </linearGradient>
+              <path id="shirt" d="M89 464Q86 411 132 379C107 343 122 308 158 299Q246 276 353 301C392 310 402 353 376 382Q405 396 418 433Q443 481 411 498C375 521 150 531 101 493Q90 486 89 464Z"/>
+              <path id="jaw" d="M95 224C79 125 181 93 250 93S422 125 405 229C443 210 456 285 404 286C393 336 308 363 250 363C187 363 110 335 96 286C41 284 57 207 95 224Z"/>
+              <path id="mane" d="M97 260C84 242 79 222 77 207Q62 218 49 214Q63 198 60 173Q55 134 89 109Q64 109 55 92Q79 94 108 69Q145 37 196 48Q183 33 165 35C185 14 218 22 237 40C237 26 247 17 264 14Q256 25 259 40Q317 17 361 52Q374 49 382 41Q388 58 373 68C416 71 442 105 437 136Q433 130 422 127C452 160 431 187 447 207Q437 210 423 202L404 260Q387 238 383 200Q366 198 336 166Q339 181 346 193Q292 187 258 148Q245 180 198 201Q206 183 205 165C182 194 140 201 130 198Q122 221 121 240Q111 233 110 218Q102 249 97 260Z"/>
+              <path id="arm" d="M100 394Q83 393 75 403Q69 409 72 427C50 443 45 496 76 508Q113 528 152 506Q180 492 173 442Q183 428 172 421Z"/>
+              <path id="hand" d="M90 404Q80 383 94 366Q99 360 106 361Q111 352 120 352Q126 344 136 347L153 331Q168 316 177 329Q183 337 174 346L154 367Q173 379 160 410L151 427Z"/>
+              <g id="eye">
+                <path d="M-36 0Q-35-35-3-34Q31-35 32 4Q29 35 1 35Q-30 36-36 0Z" fill="#fffaf2"/>
+                <ellipse cy="1" rx="26.3" ry="33.5" fill="url(#iris)" stroke="#371e27" stroke-width="4"/>
+                <ellipse cy="-3" rx="17" ry="23" fill="#301925"/>
+                <path d="M-37 0C-40-40-6-44 17-32Q32-23 31-1Q27-19 15-25C-11-37-30-23-37 0Z" fill="#351b2b" stroke="#351b2b" stroke-width="3.6"/>
+                <path d="M-20 15Q-17 23-8 25M14 21l3-4" fill="none" stroke="#ffcf85" stroke-width="3.6"/>
+                <circle cx="-10" cy="-15" r="9.3" fill="white"/>
+                <circle cx="10.5" cy="8.5" r="4.5" fill="#fff9e6"/>
+                <ellipse cx="11" cy="-22" rx="4.8" ry="2.9" fill="#fff8ed" opacity=".52"/>
+              </g>
+            </defs>
+            <g stroke-linejoin="round" stroke-linecap="round">
+              <g stroke="#fffaf5" fill="#fffaf5" stroke-width="24"><g class="head"><use href="#jaw"/><use href="#mane"/></g><use href="#shirt"/><g transform="translate(-21 0)"><use href="#arm"/><use href="#hand"/></g></g>
+              <use href="#shirt" stroke="#39223e" stroke-width="6" fill="url(#jumper)"/>
+              <path d="M116 480Q174 511 313 502Q374 498 381 447L399 493Q352 520 182 512L121 496Z" fill="#67449d"/>
+              <path d="M374 383Q359 400 326 405Q353 418 371 406Q395 440 398 489Q399 461 416 454Q413 409 374 383Z" fill="#b398ea"/>
+              <path d="M377 414Q373 442 386 471M394 446Q409 432 418 438" stroke="#543475" stroke-width="4" fill="none"/>
+              <path d="M122 366Q206 368 241 404Q258 416 307 401Q350 413 383 379L394 348L331 297L147 315Z" fill="#583579" opacity=".6"/>
+              <path fill="#553375" stroke="#39223e" stroke-width="5" d="M145 339L218 301L319 308Q368 318 367 362L252 397Z"/>
+              <path fill="#ffc0a1" stroke="#4a2431" stroke-width="5" d="M219 324L216 370L253 395L293 377L287 321Z"/>
+              <path fill="url(#jumper)" stroke="#39223e" stroke-width="5" d="M128 324C148 314 189 345 253 392Q320 325 386 322C409 375 361 393 302 397Q230 413 150 389Q113 377 128 324Z"/>
+              <path d="M144 348Q187 369 253 392C312 368 346 331 374 335Q357 339 339 356Q305 393 253 392Q174 385 144 348Z" fill="#c2a0ef"/>
+              <path d="M249 392Q265 398 281 398M324 392Q359 383 363 365M195 400Q181 418 174 451" fill="none" stroke="#593274" stroke-width="4"/>
+              <g fill="#ffdebd" stroke="#4c284b" stroke-width="4">
+                <circle cx="214" cy="395" r="8"/><circle cx="289" cy="396" r="8"/>
+              </g>
+              <g fill="none">
+                <path id="strings" d="M214 396Q213 417 202 449L199 469M288 397Q285 425 291 439L293 460"/>
+                <use href="#strings" stroke="#442648" stroke-width="11"/><use href="#strings" stroke="#fff6e9" stroke-width="5.5"/>
+                <path d="M200 467l1-7M293 459l-1-7" stroke="#ffac9c" stroke-width="6"/>
+              </g>
+              <g transform="translate(329 423) rotate(-6 20 20)">
+                <path id="initial" d="M2 31H7Q12 25 12 4H37V31H42V46H33V39H11V46H2ZM17 31H28V12H21Q21 24 17 31Z" fill-rule="evenodd" stroke-width="4.5"/>
+                <use href="#initial" y="2" stroke="#542574" fill="#52287b"/>
+                <use href="#initial" stroke="#fff4df" fill="#ffd4df"/>
+                <path d="M1 2v9m-4-4h8M43 17v9m-4-5h8" stroke="#fff4c0" stroke-width="3"/>
+              </g>
+              <g class="head">
+                <g stroke-width="5.6" stroke="#472333" fill="url(#complexion)">
+                  <use href="#jaw"/>
+                  <path d="M95 251Q77 231 76 252Q77 260 86 265M405 251Q424 231 424 252Q423 260 414 265" stroke-width="4.3" stroke="#cb7267" fill="#f9aa91"/>
+                </g>
+                <path d="M99 213Q165 228 190 196L184 213Q212 214 254 167Q293 208 360 205L350 187Q380 213 396 215V125L105 131Z" fill="#f4a17d" opacity=".52"/>
+                <path d="M102 275Q126 323 204 341Q286 360 365 310Q332 344 258 355Q138 349 102 275Z" fill="#ffedce" opacity=".38"/>
+                <g fill="url(#blush)">
+                  <ellipse cx="146" cy="292" rx="48" ry="28"/><ellipse cx="354" cy="292" rx="48" ry="28"/>
+                </g>
+                <path d="M128 289l-4 8M139 288l-4 8M150 288l-4 8M354 288l-4 8M365 288l-4 8M376 289l-4 8" fill="none" stroke="#ef7772" stroke-width="3.4"/>
+                <g fill="#ffecdb">
+                  <circle cx="154" cy="293" r="2.8"/><circle cx="344" cy="293" r="2.8"/>
+                </g>
+                <g class="gaze">
+                  <g class="open-left"><use href="#eye" x="177" y="250"/></g>
+                  <g class="open-right"><use href="#eye" x="323" y="250"/></g>
+                </g>
+                <g fill="none" stroke="#462337" stroke-width="9">
+                  <path class="closed-left" d="M148 258Q175 225 202 257"/>
+                  <path class="closed-right" d="M298 257Q325 225 352 258"/>
+                </g>
+                <path d="M244 276Q249 272 254 276" stroke="#e99879" stroke-width="4" fill="none"/>
+                <g stroke="#542330" stroke-width="5.5">
+                  <path class="smile" d="M223 295Q249 319 277 295" fill="none"/>
+                  <g class="chatting">
+                    <path d="M226 296Q250 300 274 296Q270 324 250 324Q230 324 226 296Z" fill="#922c45"/>
+                    <path d="M236 315Q250 303 264 315Q250 330 236 315" fill="#ff93a2" stroke="none"/>
+                  </g>
+                </g>
+                <use href="#mane" fill="url(#fringe)" stroke="#3f2032" stroke-width="6.5"/>
+                <path d="M66 165Q78 133 114 123Q98 150 108 209Q115 183 133 172L131 194Q170 186 194 157Q166 178 148 172Q187 153 203 120Q212 150 232 151L219 139Q233 143 243 133Q228 113 243 83Q219 157 331 186L315 155Q321 161 329 161C324 150 325 144 325 144Q359 188 384 190Q364 158 364 137Q390 175 403 234Q407 190 418 174Q419 189 437 201Q431 189 429 174C420 153 401 144 394 127Q385 140 400 163Q345 132 345 103Q330 118 349 156Q293 133 272 97Q276 118 292 137Q246 122 255 81L225 73L175 126L110 92Q111 111 113 113Q76 124 66 165Z" fill="#51273a" opacity=".45"/>
+                <path d="M79 154Q74 163 74 183M104 161Q93 183 99 212M147 179Q203 150 217 112Q221 134 233 144M272 91Q274 135 321 161M312 88Q327 129 355 137M368 105Q396 119 400 144M193 50Q205 51 215 57M253 43L243 53" fill="none" stroke="#492534" stroke-width="4" opacity=".83"/>
+                <path d="M81 97C125 77 140 40 203 64C140 52 127 111 81 97ZM186 64Q163 86 143 111Q163 107 190 91Q180 108 170 115Q210 99 225 73L211 80Q218 70 224 67Z" fill="#df8d5b" opacity=".65"/>
+                <path d="M250 59Q305 26 355 63Q313 52 297 63Q312 70 317 82Q281 68 250 59Z" fill="#e59263" opacity=".74"/>
+                <path d="M126 88l11-7M146 77l6-3M94 130l-6 7M279 55l12-3M343 84l10 7" stroke="#ffc187" stroke-width="6.5" opacity=".72"/>
+                <path d="M70 98Q90 101 111 87M110 73Q135 51 172 52M285 39Q318 35 342 47M387 77Q413 85 423 106" stroke="#ffbf85" fill="none" stroke-width="4.4" opacity=".74"/>
+                <path d="M148 210Q173 196 197 204M302 202Q326 195 348 208" fill="none" stroke="#562537" stroke-width="7.5" class="brows"/>
+              </g>
+              <g class="gesture" transform="translate(-21 0)">
+                <use href="#hand" fill="url(#complexion)" stroke="#502432" stroke-width="5.6"/>
+                <path d="M107 360Q96 357 89 367Q82 376 92 386L110 399Q122 406 129 396Q135 390 128 382Q146 385 147 368L141 356Q130 338 119 352Q111 349 107 360Z" fill="#ffdbb6"/>
+                <path d="M91 389Q79 379 91 365Q96 358 107 360Q111 348 120 352Q124 344 136 347M107 360L124 373Q137 385 127 395Q120 402 103 389M120 353L139 365Q151 377 138 384L131 384" fill="none" stroke="#502432" stroke-width="4.8"/>
+                <path d="M145 392Q134 378 140 371L119 346Q109 332 120 326Q128 322 139 332L161 354Q180 376 157 411" fill="url(#complexion)" stroke="#502432" stroke-width="5.3"/>
+                <path d="M156 364Q166 378 150 404L141 397Q157 392 156 364Z" fill="#fa9887"/>
+                <path d="M122 333q-4 4 3 10M162 331l4-1" stroke="#fff5d8" fill="none" stroke-width="4"/>
+                <use href="#arm" fill="url(#jumper)" stroke="#39223e" stroke-width="6"/>
+                <path d="M72 427Q114 432 173 442M80 396L165 420" fill="none" stroke="#402242" stroke-width="5.5"/>
+                <path d="M86 399L80 424M100 403L94 428M114 409L108 429M128 414L122 432M141 417L135 433M156 423L150 436M168 426L163 438" stroke="#644199" stroke-width="3.8" fill="none"/>
+                <path d="M70 448Q58 483 88 497Q162 509 167 445Q176 517 100 511Q46 506 70 448Z" fill="#624294"/>
+                <path d="M72 432L100 448L123 440Q99 456 85 452ZM167 448Q138 459 148 489Q158 477 167 448" fill="#5e3d8f"/>
+                <path d="M76 441Q61 457 67 473M79 412l1-6" stroke="#dfbcfc" stroke-width="7" fill="none"/>
+                <g class="tiny-heart">
+                  <use href="#heart" transform="translate(106 265) scale(.88)" fill="#fff9f8" stroke="#fff9f8" stroke-width="16"/>
+                  <use href="#sweet" x="106" y="265" width="70.4" height="70.4"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </span>
+        <span class="hint">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 32 32" aria-hidden="true" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M9 11a6 6 0 1 1 11-2M13 20V9a2.2 2.2 0 0 1 4.4 0v6.5a2.2 2.2 0 0 1 4.4 0v1a2.1 2.1 0 0 1 4.1 0v2a2 2 0 0 1 4 .2V22c0 4-3.1 7.3-6 7.3h-6.2c-2.5 0-4-1.3-6-3.2l-6-7c-2-2.5.3-5.3 3-3.4z" transform="translate(-1 0)"/>
+          </svg>
+          Нажми на меня
+        </span>
+      </button>
+    </div>
+  </main>
+  <div id="burst" aria-hidden="true"></div>
+  <div id="notice" role="status"></div>
+  <audio id="player" preload="none"></audio>
+</body>
+</html>
